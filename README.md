@@ -2,6 +2,7 @@
 The purpose of this repository is to store all the weapon mods I have created and share them
 
 ### :red_circle: Status
+This was personal project so, its will not be perfect
 Tested in Native port but untested in emulator since i didn't use it
 
 ### Install
